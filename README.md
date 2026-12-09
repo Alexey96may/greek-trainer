@@ -1,9 +1,16 @@
-# GreekTrainer
+# greek-trainer
+
+[![Vue 3](https://img.shields.io/badge/Vue-3.5-4FC08D?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+[![Capacitor](https://img.shields.io/badge/Capacitor-8.x-119EFF?logo=capacitor&logoColor=white)](https://capacitorjs.com/)
+[![Vitest](https://img.shields.io/badge/Vitest-4.x-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev/)
+[![Live PWA](https://img.shields.io/badge/PWA-Live-0F766E)](https://alexey96may.github.io/greek-trainer/)
 
 A highly optimized, modern application for learning and memorizing Greek languages (with advanced support for Greek grammar, phonetics, and dynamic exercise building). Available as a **Progressive Web App (PWA)** and a native **Android APK** powered by Capacitor.
 
--   🔗 **Live Web App (PWA):** [alexey96may.github.io/WordsTrainer/](https://alexey96may.github.io/WordsTrainer/)
--   🔗 **Download Android APK:** [github.com/Alexey96may/WordsTrainer/releases](https://github.com/Alexey96may/WordsTrainer/releases)
+-   🔗 **Live Web App (PWA):** [alexey96may.github.io/greek-trainer/](https://alexey96may.github.io/greek-trainer/)
+-   🔗 **Download Android APK:** [github.com/Alexey96may/greek-trainer/releases](https://github.com/Alexey96may/greek-trainer/releases)
 
 ---
 
@@ -53,8 +60,8 @@ Make sure you have Node.js installed on your machine.
 1. **Clone the repository:**
 
     ```bash
-    git clone [https://github.com/Alexey96may/WordsTrainer.git](https://github.com/Alexey96may/WordsTrainer.git)
-    cd WordsTrainer
+    git clone https://github.com/Alexey96may/greek-trainer.git
+    cd greek-trainer
     ```
 
 2. **Install dependencies:**

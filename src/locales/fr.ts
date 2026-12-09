@@ -1,12 +1,12 @@
 export default {
     meta: {
-        title: "αGreek — WordsTrainer",
+        title: "αGreek — GreekTrainer",
         description:
             "Application optimisée pour l'entraînement efficace du vocabulaire et de la grammaire du grec.",
         keywords:
             "vue, typescript, entraîneur de langue, langue grecque, grammaire, apprentissage dynamique",
         author: "Aleksey",
-        og_title: "WordsTrainer — Plateforme moderne pour apprendre le grec",
+        og_title: "GreekTrainer — Plateforme moderne pour apprendre le grec",
         og_description:
             "Application optimisée pour l'entraînement efficace du vocabulaire et de la grammaire du grec.",
         home: "αGreek. Page d'accueil",

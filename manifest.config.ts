@@ -1,7 +1,7 @@
 export const manifestData = {
     name: "αGreek Trainer",
-    start_url: "/WordsTrainer/",
-    scope: "/WordsTrainer/",
+    start_url: "/greek-trainer/",
+    scope: "/greek-trainer/",
     short_name: "αGreek Trainer",
     display: "standalone" as const,
     background_color: "#000000",

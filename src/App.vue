@@ -24,7 +24,7 @@ watch(locale, async (newLocale) => {
 useHead(
     computed(() => {
         const currentPath = route.fullPath;
-        const baseUrl = "https://alexey96may.github.io/WordsTrainer";
+        const baseUrl = "https://alexey96may.github.io/greek-trainer";
 
         const fullUrl = `${baseUrl}${
             currentPath.startsWith("/") ? "" : "/"

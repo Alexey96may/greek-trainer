@@ -9,7 +9,7 @@ import { manifestData } from "./manifest.config";
 // https://vite.dev/config/
 export default defineConfig(({ command, mode }) => {
     const isCapacitor = mode === "capacitor";
-    const currentBase = isCapacitor ? "./" : "/WordsTrainer/";
+    const currentBase = isCapacitor ? "./" : "/greek-trainer/";
 
     return {
         plugins: [
@@ -26,7 +26,7 @@ export default defineConfig(({ command, mode }) => {
                           workbox: {
                               navigateFallback: `${currentBase}index.html`,
                               navigateFallbackDenylist: [
-                                  /^\/WordsTrainer\/api/,
+                                  /^\/greek-trainer\/api/,
                               ],
                           },
                       }),
