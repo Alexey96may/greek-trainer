@@ -1,5 +1,7 @@
 # greek-trainer
 
+![greek-trainer banner](docs/banner.jpeg)
+
 [![Vue 3](https://img.shields.io/badge/Vue-3.5-4FC08D?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
@@ -11,6 +13,14 @@ A highly optimized, modern application for learning and memorizing Greek languag
 
 -   🔗 **Live Web App (PWA):** [alexey96may.github.io/greek-trainer/](https://alexey96may.github.io/greek-trainer/)
 -   🔗 **Download Android APK:** [github.com/Alexey96may/greek-trainer/releases](https://github.com/Alexey96may/greek-trainer/releases)
+
+---
+
+## Screenshots
+
+|                     Word of the Day                     |                 Interactive Trainer                 |
+| :-----------------------------------------------------: | :-------------------------------------------------: |
+| ![Word of the Day](docs/screenshot-word-of-the-day.jpg) | ![Interactive Trainer](docs/screenshot-trainer.jpg) |
 
 ---
 
